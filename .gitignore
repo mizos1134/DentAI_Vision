@@ -1,0 +1,27 @@
+# Ignore virtual environments
+venv/
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore temporary/system files
+.DS_Store
+*.log
+*.tmp
+*.zip
+*.tar
+*.tar.gz
+
+# Ignore large model weights
+*.pt
+*.pth
+
+# Keep folder structures
+!models/
+!Images/
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
