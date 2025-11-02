@@ -135,6 +135,27 @@ Pillow
 
 ---
 
+## 📦 Model Weights
+
+The trained models used in this project are available on **Hugging Face** for download:
+
+| Model | Description | Download Link |
+|--------|--------------|----------------|
+| `yolo_model.pt` | YOLOv11m for tooth detection, FDI-based enumeration, ROI extraction, and impacted tooth classification | [Download from Hugging Face](https://huggingface.co/Mizos1134/DentAI_Models/resolve/main/yolo_model.pt) |
+| `mrcnn_model.pth` | Mask R-CNN (ResNet50-FPN) for dental caries segmentation | [Download from Hugging Face](https://huggingface.co/Mizos1134/DentAI_Models/resolve/main/mrcnn_model.pth) |
+
+> **Usage instructions:**
+> 1. Download both model files from the links above.  
+> 2. Place them inside the `models/` directory in your local project folder.  
+> 3. Run the system using:
+>    ```bash
+>    python pipeline.py
+>    ```
+> 4. The pipeline will automatically load the models and launch the Gradio interface.
+
+---
+
+
 ## 📈 Performance Summary
 
 | Module               | Precision | Recall | F1-score |
